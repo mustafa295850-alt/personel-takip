@@ -1,0 +1,50 @@
+{
+  "ortak.js": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.9727542,
+    "ast_hash": "b04bac2e40d7481873e584b0633b04db",
+    "semantic_hash": ""
+  },
+  "sw.js": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.9727607,
+    "ast_hash": "7cadd908a2ca6761bc6d925426baf672",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.9727633,
+    "ast_hash": "d364eece6df5a5e395d818b1cfecfb13",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.972765,
+    "ast_hash": "31d6c6470efcf5c4ebad73928283efe9",
+    "semantic_hash": ""
+  },
+  "simge-180.png": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.9727669,
+    "ast_hash": "66289cc23022105c516f80b6a2c7e3e2",
+    "semantic_hash": ""
+  },
+  "simge-192.png": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.9727685,
+    "ast_hash": "1caa4d0bcfbda7aebb144a6840bd5253",
+    "semantic_hash": ""
+  },
+  "simge-512-maskable.png": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.97277,
+    "ast_hash": "a423ea94791f9599244125c2e5a6a91d",
+    "semantic_hash": ""
+  },
+  "simge-512.png": {
+    "mtime": 1796630737.759681,
+    "seen": 1796630975.9727714,
+    "ast_hash": "184036ee7dbcf9e12957991e1aa87769",
+    "semantic_hash": ""
+  }
+}
